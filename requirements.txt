@@ -1,4 +1,4 @@
-vid2vtf==3.2.3
+vid2vtf==3.2.4
 obsws-python==1.8.1
 paramiko==5.1.0
 PyDirectInput==1.0.4
